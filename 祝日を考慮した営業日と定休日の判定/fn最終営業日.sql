@@ -1,7 +1,7 @@
 --概要　　　：任意の年月の最終営業日を求めます。
 --引数　　　：[@year] …対象年
 --　　　　　　[@month]…対象月
---戻り値　　：任意の年月の第n日曜日の日付
+--戻り値　　：任意の年月の最終営業日の日付
 IF (EXISTS(SELECT * FROM sys.objects WHERE (type = 'FN') AND (name = 'fn最終営業日')))
 BEGIN
     DROP FUNCTION fn最終営業日;
