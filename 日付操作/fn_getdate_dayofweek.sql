@@ -1,9 +1,9 @@
 --概要　　　：任意の年月の第ｎ回目の〇曜日の日付を求めます
---引数　　　：[@year] 　　…対象年
---　　　　　　[@month]　　…対象月
+--引数　　　：[@yyyy] 　　…対象年
+--　　　　　　[@mm]　　　 …対象月
 --　　　　　　[@num]　　　…何番目の曜日か、第1曜日なら1、第3曜日なら3
 --　　　　　　[@dayofweek]…1（日曜日）から7（土曜日）までの数字を返します
---戻り値　　：任意の年月の第n日曜日の日付
+--戻り値　　：任意の年月の第ｎ回目の指定した曜日の日付
 IF (EXISTS(SELECT * FROM sys.objects WHERE (type = 'FN') AND (name = 'fn_getdate_dayofweek')))
 BEGIN
     DROP FUNCTION fn_getdate_dayofweek;

@@ -1,7 +1,7 @@
 --概要　　　：指定した日付の期間に該当する税抜金額から消費税額を返します。
 --引数　　　：[@税抜金額]
 --　　　　　　[@対象日付]
---戻り値　　：税抜金額
+--戻り値　　：消費税額
 IF (EXISTS(SELECT * FROM sysobjects WHERE (type = 'FN') AND (name = 'fn消費税')))
 BEGIN
     DROP FUNCTION fn消費税;

@@ -14,6 +14,6 @@ CREATE FUNCTION fn_getdate_syunbun
 RETURNS INT
 AS
 BEGIN
-    RETURN (CONVERT(INT, ((20.8431 + 0.242194 * (@year - 1980)) - ((@year - 1980) / 4.000000))));
+    RETURN (CONVERT(INT, ((20.8431 + 0.242194 * (@year - 1980)) - (CONVERT(INT, ((@year - 1980) / 4.000000))))));
 END
 GO

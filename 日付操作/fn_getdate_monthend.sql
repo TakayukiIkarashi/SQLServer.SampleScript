@@ -1,6 +1,7 @@
---概要　　　：引数に指定された年の春分の日を返します
---引数　　　：[@yyyy]…対象年
---戻り値　　：引数に指定された年の春分の日
+--概要　　　：引数に指定された年月の月末を返します
+--引数　　　：[@year] …対象年
+--　　　　　　[@month]…対象月
+--戻り値　　：対象年月の月末
 IF (EXISTS(SELECT * FROM sys.objects WHERE (type = 'FN') AND (name = 'fn_getdate_monthend')))
 BEGIN
     DROP FUNCTION fn_getdate_monthend;
